@@ -1,22 +1,35 @@
-# sv
+# Tinental Exercise
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+A SvelteKit web application for managing a simple school registry, allowing you to view and add students and teachers. Built with SvelteKit, TypeScript, and TailwindCSS.
 
-## Creating a project
+## Features
 
-If you're seeing this, you've probably already done this step. Congrats!
+- View students and teachers in organized tables
+- Add new students with First Name, Last Name, Age, and Class
+- Add new teachers with First Name, Last Name, and Subject
+- Mock in-memory data storage (no backend required)
 
+## Prerequisites
+
+- Node.js (v20.19 or higher recommended)
+- npm (comes with Node.js)
+
+## Installation
+
+1. Clone the repository:
 ```sh
-# create a new project in the current directory
-npx sv create
-
-# create a new project in my-app
-npx sv create my-app
+git clone https://github.com/bergermatheus/tinental_exercise.git
+cd tinental_exercise
 ```
 
-## Developing
+2. Install dependencies:
+```sh
+npm install
+```
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+## Development
+
+Start a development server:
 
 ```sh
 npm run dev
@@ -25,14 +38,18 @@ npm run dev
 npm run dev -- --open
 ```
 
-## Building
+The app will be available at `http://localhost:5173` (or the port shown in the terminal).
 
-To create a production version of your app:
 
-```sh
-npm run build
-```
+## Project Structure
 
-You can preview the production build with `npm run preview`.
+- `src/lib/components/` - Svelte components (StudentForm, StudentTable, TeacherForm, TeacherTable)
+- `src/lib/services/` - Mock services for data management
+- `src/lib/types/` - TypeScript type definitions
+- `src/routes/` - SvelteKit routes and pages
 
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+## Technologies Used
+
+- **SvelteKit** - Framework
+- **TypeScript** - Type safety
+- **TailwindCSS** - Styling
